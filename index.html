@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Básico -->
+    <meta name="description" content="Aplicativo online gratuito para gerar e aprender a tabuada de forma simples e rápida. Ideal para estudantes e professores.">
+    <meta name="keywords" content="tabuada, matemática, calculadora, educação, aprender, online">
+    <meta name="author" content="Nexuscleo">
+    
+    <!-- Open Graph / Redes Sociais -->
+    <meta property="og:title" content="Tabuada Online">
+    <meta property="og:description" content="Aplicativo online gratuito para gerar e aprender a tabuada de forma simples e rápida.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://seusite.com.br/">
+    
+    <!-- Google AdSense - Configuração Principal -->
+    <!-- AVISO IMPORTANTE: Substitua "ca-pub-XXXXXXXXXXXXXXXX" pelo seu Publisher ID real do AdSense -->
+    <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css"
+        integrity="sha512-9xKTRVabjVeZmc+GUW8GgSmcREDunMM+Dt/GrzchfN8tkwHizc5RP4Ok/MXFFy5rIjJjzhndFScTceq5e6GvVQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon (Ícone na aba do navegador) -->
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/1046/1046269.png">
+
+    <title>Tabuada</title>
+</head>
+
+<body>
+    <div class="glass-container">
+        <header>
+            <h1>Tabuada<span class="neon-text">.</span></h1>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <label for="num">Número:</label>
+                <div class="input-wrapper">
+                    <input type="number" name="number" id="num" placeholder="Ex: 5">
+                    <button type="button" id="btn">Gerar <i class="fa-solid fa-calculator"></i></button>
+                </div>
+                <p class="error-msg" id="error-msg">Por favor, digite um número!</p>
+            </div>
+
+            <div class="result-container">
+                <ul id="tab">
+                    <li class="placeholder-msg">Digite um número acima</li>
+                </ul>
+            </div>
+        </main>
+
+        <footer>
+            <div class="social-buttons">
+                <a href="https://github.com/nexuscleo" target="_blank" class="btn github">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/nexuscleo/" target="_blank" class="btn linkedin">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/js/all.min.js"
+        integrity="sha512-8py0AXTY8pfAroJmBkYfJ+VuKUKMMsUOC1MldW9kkC/k4SZi6AexSDS60QYn41U2rp8KL9IpVHy8FxW2TDmjDA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+
+</html>
